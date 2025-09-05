@@ -32,4 +32,4 @@
 
 ---
 
-
+Segue o link de visualização do projeto: https://gerar-qr-code-eta.vercel.app/
